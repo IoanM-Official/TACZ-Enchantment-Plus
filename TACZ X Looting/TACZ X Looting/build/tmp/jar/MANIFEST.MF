@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Specification-Title: TACZ Enchantment Plus
+Specification-Vendor: com.user.taczenchantmentplus
+Specification-Version: 1
+Implementation-Title: TACZ X Looting
+Implementation-Version: 2.0.1
+Implementation-Vendor: com.user.taczenchantmentplus
+Implementation-Timestamp: 2026-05-03T13:24:56+0300
+

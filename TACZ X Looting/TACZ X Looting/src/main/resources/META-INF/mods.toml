@@ -1,0 +1,16 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+issueTrackerURL="https://github.com/user/taczenchantmentplus/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+updateJSONURL="https://github.com/user/taczenchantmentplus/updates.json"
+displayURL="https://github.com/user/taczenchantmentplus"
+logoFile="logo.png"
+credits="Thanks to TACZ team"
+authors="${mod_authors}"
+description='''${mod_description}'''
+dependencies.${mod_id}=[]

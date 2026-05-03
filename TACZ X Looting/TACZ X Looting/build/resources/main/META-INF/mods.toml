@@ -1,0 +1,16 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+issueTrackerURL="https://github.com/user/taczenchantmentplus/issues"
+
+[[mods]]
+modId="taczenchantmentplus"
+version="2.0.1"
+displayName="TACZ Enchantment Plus"
+updateJSONURL="https://github.com/user/taczenchantmentplus/updates.json"
+displayURL="https://github.com/user/taczenchantmentplus"
+logoFile="logo.png"
+credits="Thanks to TACZ team"
+authors="IoanM"
+description='''Adds Enchantment compatibility to TACZ guns.'''
+dependencies.taczenchantmentplus=[]

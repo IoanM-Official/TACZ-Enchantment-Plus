@@ -1,0 +1,17 @@
+Supported TACZ gun enchantments (via enchanted book/anvil):
+
+- Sharpness
+- Smite
+- Bane of Arthropods
+- Fire Aspect
+- Knockback
+- Sweeping Edge
+- Looting
+- Mending
+- Unbreaking
+- Efficiency
+
+Notes:
+- These are the enchantments accepted by the mod's TACZ anvil compatibility handler.
+- The Looting enchantment is also applied on mob kills via the LootingLevelEvent.
+- Some enchantment effects may depend on how TACZ gun behavior is implemented by the TACZ mod.
